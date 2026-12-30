@@ -24,4 +24,4 @@ The user connects their store through the remote MCP OAuth flow (`https://mcp.ge
 2. **Preserve BIGINT Identifiers as Strings**:
    - Always treat `blockerId`, `actionId`, `runId`, `jobId`, and `proposalId` as decimal strings. Never coerce them to floating-point numbers.
 3. **Confirmation Before Credit-Consuming or Storefront Writes**:
-   - Always obtain explicit user confirmation in the current task before calling write tools (`gentoo_action_approve`, `gentoo_action_rollback`, `gentoo_action_pause`, `gentoo_action_restore`, `gentoo_goal_propose`, `gentoo_goal_select`, or shop deploy-mode updates).
+   - Always obtain explicit user confirmation in the current task before calling write tools (`gentoo_action_approve`, `gentoo_action_rollback`, `gentoo_action_pause`, `gentoo_action_restore`, `gentoo_goal_propose`, or `gentoo_goal_select`).
